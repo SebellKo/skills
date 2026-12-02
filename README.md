@@ -13,6 +13,7 @@
 | [dev-mode](skills/dev-mode/SKILL.md) | 명시적으로 호출하면 네 플레이북에 따라 Issue 등록부터 구현·리뷰·QA와 결과 PR 게시까지 진행합니다. |
 | [create-issue](skills/create-issue/SKILL.md) | 목표·요구사항·제약·완료 조건을 Issue로 등록하거나 갱신합니다. |
 | [create-pr](skills/create-pr/SKILL.md) | 저장소 템플릿에 Issue, 실제 화면 비교와 사용자 검증 절차를 담아 PR을 생성·갱신합니다. |
+| [explain-work](skills/explain-work/SKILL.md) | 작업의 변경 전후, 동작 흐름, 선택 이유와 검증 범위를 설명합니다. |
 | [reflect](skills/reflect/SKILL.md) | 명시적으로 호출하면 대화와 제공한 피드백에서 지속적으로 적용할 스킬 개선안을 제안하고, 승인된 수정을 반영합니다. |
 
 작업·회고·TypeScript 스킬은 `skills/<스킬 이름>/`, 원칙 스킬은 `skills/principles/<스킬 이름>/`에서 관리합니다.
@@ -45,9 +46,9 @@
 
 [typescript-best-practices](skills/typescript-best-practices/SKILL.md)는 TypeScript 작업에서 사용하며, 타입·경계 원칙과 구체적인 코드 예제를 연결합니다.
 
-작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사하면 28개 스킬의 참조가 연결됩니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 pstack의 명시적 호출 설정을 Codex의 `allow_implicit_invocation: false`로 옮겼으며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
+작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사하면 29개 스킬의 참조가 연결됩니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 pstack의 명시적 호출 설정을 Codex의 `allow_implicit_invocation: false`로 옮겼으며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
 
-원칙과 TypeScript 스킬의 출처는 [pstack 원본](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack)입니다. 영문 본문을 유지하고 Codex 호출 설정과 참조 링크만 조정했습니다. 17개 원칙 스킬의 원본 커밋과 MIT 고지는 상위 [LICENSE](skills/principles/LICENSE)에서 함께 관리합니다. `reflect`의 고지는 [자체 LICENSE](skills/reflect/LICENSE)에 있습니다. 그 밖의 외부 원문을 사용한 스킬은 각 폴더의 `THIRD_PARTY_NOTICES.txt`를 유지합니다.
+원칙과 TypeScript 스킬의 출처는 [pstack 원본](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack)입니다. 영문 본문을 유지하고 Codex 호출 설정과 참조 링크만 조정했습니다. 17개 원칙 스킬의 원본 커밋과 MIT 고지는 상위 [LICENSE](skills/principles/LICENSE)에서 함께 관리합니다. `reflect`의 고지는 [자체 LICENSE](skills/reflect/LICENSE)에, `explain-work`의 고지는 [자체 LICENSE](skills/explain-work/LICENSE)에 있습니다. 그 밖의 외부 원문을 사용한 스킬은 각 폴더의 `THIRD_PARTY_NOTICES.txt`를 유지합니다.
 
 원칙은 `skills/principles/` 폴더를 `LICENSE`와 함께 통째로 설치하세요. 개별 설치 도구로 원칙 폴더만 스킬 루트에 복사하면 참조 경로가 달라지고 공통 고지가 빠집니다. 원칙 하나를 별도로 복사·배포할 때도 이 파일을 해당 배포본에 포함하고 참조 경로를 맞춰야 합니다.
 
