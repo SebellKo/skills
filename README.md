@@ -13,7 +13,7 @@
 | [dev-mode](skills/dev-mode/SKILL.md) | 명시적으로 호출하면 네 플레이북에 따라 Issue 등록부터 구현·리뷰·QA와 결과 PR 게시까지 진행합니다. |
 | [create-issue](skills/create-issue/SKILL.md) | 목표·요구사항·제약·완료 조건을 Issue로 등록하거나 갱신합니다. |
 | [create-pr](skills/create-pr/SKILL.md) | 저장소 템플릿에 Issue, 실제 화면 비교와 사용자 검증 절차를 담아 PR을 생성·갱신합니다. |
-| [explain-work](skills/explain-work/SKILL.md) | 작업의 변경 전후, 동작 흐름, 선택 이유와 검증 범위를 설명합니다. |
+| [explain-work](skills/explain-work/SKILL.md) | 배경지식이 없는 비개발자도 작업의 목적, 변경 전후, 동작 원리와 검증 범위를 이해하도록 설명합니다. |
 | [reflect](skills/reflect/SKILL.md) | 명시적으로 호출하면 대화와 제공한 피드백에서 지속적으로 적용할 스킬 개선안을 제안하고, 승인된 수정을 반영합니다. |
 
 작업·회고·TypeScript 스킬은 `skills/<스킬 이름>/`, 원칙 스킬은 `skills/principles/<스킬 이름>/`에서 관리합니다.
