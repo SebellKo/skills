@@ -6,6 +6,7 @@
 | --- | --- |
 | [plan-project](skills/plan-project/SKILL.md) | 대화로 첫 출시 범위와 핵심 흐름을 정한 뒤 기획 초안을 작성하고, 요청에 따라 Draft PR에서 다듬습니다. |
 | [check-feasibility](skills/check-feasibility/SKILL.md) | 기획과 현재 코드를 비교하고 제품에 영향을 주는 제약은 사용자에게 확인합니다. |
+| [breakdown-project](skills/breakdown-project/SKILL.md) | 기획을 검증 가능한 작업으로 나누고 실행 순서와 의존성을 정한 뒤, 승인된 안을 GitHub Issue로 등록합니다. |
 | [doc-coauthoring](skills/doc-coauthoring/SKILL.md) | Anthropic 원본 문서 공동 작성·독자 검토 스킬입니다. |
 | [design-code](skills/design-code/SKILL.md) | 독립적인 서브에이전트 설계를 메인이 비교·통합해 하나의 코드 설계안으로 정리합니다. |
 | [implement-code](skills/implement-code/SKILL.md) | 서브에이전트에게 구현을 위임하고 메인이 실제 변경과 실행 결과를 검토합니다. |
@@ -50,7 +51,7 @@
 
 [typescript-best-practices](skills/typescript-best-practices/SKILL.md)는 TypeScript 작업에서 사용하며, 타입·경계 원칙과 구체적인 코드 예제를 연결합니다.
 
-작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사해 31개 스킬을 설치할 수 있습니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 `allow_implicit_invocation: false`를 사용하며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
+작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사해 설치할 수 있습니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 `allow_implicit_invocation: false`를 사용하며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
 
 원칙과 TypeScript 스킬의 출처는 [pstack 원본](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack)입니다. 영문 본문을 유지하고 Codex 호출 설정과 참조 링크만 조정했습니다. 17개 원칙 스킬의 원본 커밋과 MIT 고지는 상위 [LICENSE](skills/principles/LICENSE)에서 함께 관리합니다. `reflect`의 고지는 [자체 LICENSE](skills/reflect/LICENSE)에, `explain-work`의 고지는 [자체 LICENSE](skills/explain-work/LICENSE)에 있습니다. 그 밖의 외부 원문을 사용한 스킬은 각 폴더의 `THIRD_PARTY_NOTICES.txt`를 유지합니다.
 
@@ -61,6 +62,8 @@
 `$reflect 이번 작업에서 스킬 개선점을 찾아줘`로 회고를 시작합니다. 피드백 문서가 있으면 경로를 함께 전달할 수 있습니다. 수정안은 근거와 대상 파일을 포함하며, 이미 구체적인 수정이 승인된 경우를 제외하면 검토 후 승인을 기다립니다. `dev-mode`가 자동으로 실행하는 단계는 아닙니다.
 
 ## Issue와 PR 흐름
+
+`$breakdown-project <기획 PR URL>`로 작업 순서와 완료 조건을 검토합니다. 분해안과 게시 대상을 승인하면 `create-issue`를 통해 상위·하위 Issue를 등록하거나 갱신합니다. `$dev-mode <하위 Issue URL>`로 원하는 작업 하나를 시작합니다.
 
 `dev-mode`는 목표와 범위를 확인한 뒤 기존 Issue를 재사용하거나 생성합니다. 요구사항 변경은 같은 Issue에 반영하고, 작업·검증 후 연결된 PR을 생성하거나 갱신합니다. 로컬 작업만 요청하면 게시를 제외합니다. 다른 모듈의 단독 호출에 이 흐름을 자동 적용하지 않습니다.
 
