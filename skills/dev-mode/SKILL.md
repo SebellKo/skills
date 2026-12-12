@@ -26,7 +26,7 @@ description: 사용자가 명시적으로 호출하면 개발 요청을 네 플�
 
 네 플레이북 모두 다음 공통 절차를 적용한다.
 
-1. 목표와 대략적인 범위, 대상 저장소를 확인하고 [create-issue](../create-issue/SKILL.md)를 읽어 Issue를 등록하거나 기존 작업 Issue를 이어받는다. 먼저 풀어야 할 제품 결정만 `clarify-requirements`로 확인하고, 요구사항이 구체화되거나 바뀌면 같은 Issue를 갱신한다. 상세 구현 계획은 Issue에 넣지 않는다.
+1. 목표와 대략적인 범위, 대상 저장소를 확인하고 [create-issue](../create-issue/SKILL.md)를 읽어 Issue를 등록하거나 기존 작업 Issue를 이어받는다. 먼저 풀어야 할 제품 결정만 `plan-project`로 확인하고, 요구사항이 구체화되거나 바뀌면 같은 Issue를 갱신한다. 상세 구현 계획은 Issue에 넣지 않는다.
 2. 기준·작업 브랜치와 기존 변경을 확인한다. 관련 작업 브랜치를 재사용하거나 저장소 관례에 맞게 준비한다. 기존 작업을 덮어쓰거나 공유 기준 브랜치에 직접 결과를 쌓지 않는다. Issue와 작업 브랜치를 이후 담당자에게 전달한다.
 3. 시각적 비교와 실제 사용자 흐름 확인이 필요한지 정한다. 시각적 비교가 필요하면 코드 수정 전에 `qa-feature`에 [PR 증거 수집](../qa-feature/references/pr-evidence.md)을 요청해 변경 전 화면을 확보한다. 플레이북의 기존 기준 확인과 합쳐 수행하고, 단순 수정은 필요한 화면만 캡처한다. 이전 화면을 얻을 수 없으면 이유와 비교 한계를 남기고 확인 가능한 작업은 계속한다.
 
@@ -49,7 +49,8 @@ Issue 게시가 권한·인증 등으로 막히면 작성한 내용과 원인을
 | 스킬 | 이어받을 결과 |
 | --- | --- |
 | [create-issue](../create-issue/SKILL.md) | 작업 Issue URL·요구사항·제약·완료 조건 |
-| [clarify-requirements](../clarify-requirements/SKILL.md) | 목표·범위·요구사항·완료 조건·미결정 |
+| [plan-project](../plan-project/SKILL.md) | PRD·Spec·Story·확정 범위·미결정 |
+| [check-feasibility](../check-feasibility/SKILL.md) | 현재 코드와의 차이·의존성·사용자 결정·미확인 |
 | [design-code](../design-code/SKILL.md) | 선택한 구조·인터페이스·상태 소유권·변경 영향 |
 | [implement-code](../implement-code/SKILL.md) | 실제 변경·구현 검증·남은 문제 |
 | [review-code](../review-code/SKILL.md) | 검증된 결함·구조와 전제 문제·확인 필요 항목 |
@@ -74,7 +75,8 @@ Issue 게시가 권한·인증 등으로 막히면 작성한 내용과 원인을
 
 리뷰 지적은 근거를 확인해 수정 필요·제안·확인 필요·기각으로 판단한다. 제안을 전부 구현하거나 기대 조건을 낮춰 검증을 통과시키지 않는다. 실패 원인에 맞는 단계만 다시 진행한다.
 
-- 기대 동작이나 자료가 충돌하면 `clarify-requirements`로 해당 결정을 정리한다.
+- 제품 목표·범위·정책이 모호하면 `plan-project`로 해당 부분을 정리한다.
+- 기획과 코드·백엔드가 충돌하면 `check-feasibility`로 근거와 선택지를 확인하고 제품 결정은 사용자에게 받는다. 답변 전에는 그 결정에 의존하는 작업을 진행하지 않는다.
 - 인터페이스·책임·상태 배치가 원인이면 `design-code`로 관련 설계를 재검토한다.
 - 합의한 동작을 코드가 어기면 `implement-code`로 수정하고 관련 검사·리뷰·QA를 다시 수행한다.
 - 실행 환경이나 관찰 도구가 원인이면 해당 조건부터 바로잡고 재검증한다.
