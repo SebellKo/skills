@@ -4,7 +4,9 @@
 
 | 스킬 | 역할 |
 | --- | --- |
-| [clarify-requirements](skills/clarify-requirements/SKILL.md) | 사용자 설명, 디자인, 백엔드 자료를 바탕으로 요구사항과 완료 조건을 정리합니다. |
+| [plan-project](skills/plan-project/SKILL.md) | 인터뷰와 독자 검토로 docs/<프로젝트명>/의 PRD·Spec·Story를 작성·갱신합니다. |
+| [check-feasibility](skills/check-feasibility/SKILL.md) | 기획과 현재 코드를 비교하고 제품에 영향을 주는 제약은 사용자에게 확인합니다. |
+| [doc-coauthoring](skills/doc-coauthoring/SKILL.md) | Anthropic 원본 문서 공동 작성·독자 검토 스킬입니다. |
 | [design-code](skills/design-code/SKILL.md) | 독립적인 서브에이전트 설계를 메인이 비교·통합해 하나의 코드 설계안으로 정리합니다. |
 | [implement-code](skills/implement-code/SKILL.md) | 서브에이전트에게 구현을 위임하고 메인이 실제 변경과 실행 결과를 검토합니다. |
 | [qa-feature](skills/qa-feature/SKILL.md) | 독립 QA 에이전트가 변경 전 기준과 변경 후 기능·회귀를 검증하고 웹 화면은 ego lite로 확인합니다. |
@@ -18,7 +20,9 @@
 
 작업·회고·TypeScript 스킬은 `skills/<스킬 이름>/`, 원칙 스킬은 `skills/principles/<스킬 이름>/`에서 관리합니다.
 
-`dev-mode`는 요구사항·설계·구현·리뷰·QA 및 Issue·PR 스킬과 함께 설치하고, `$dev-mode 작업 설명`으로 명시적으로 호출합니다. 기능 구현·버그 수정·단순 수정·리팩터링 플레이북 중 작업에 맞는 흐름을 선택합니다.
+기획 문서 템플릿과 작성 안내는 [templates](templates/README.md)에 있습니다. 기획 스킬 설치 시 저장소의 `templates/`를 로컬 `skills/`와 같은 상위 경로에 심볼릭 링크로 연결하세요. 기본 설치 경로는 `~/.codex/templates`입니다.
+
+`dev-mode`는 설계·구현·리뷰·QA 및 Issue·PR 스킬과 함께 설치하고, `$dev-mode 작업 설명`으로 명시적으로 호출합니다. 기능 구현·버그 수정·단순 수정·리팩터링 플레이북 중 작업에 맞는 흐름을 선택합니다.
 
 ## 원칙 스킬
 
@@ -46,9 +50,11 @@
 
 [typescript-best-practices](skills/typescript-best-practices/SKILL.md)는 TypeScript 작업에서 사용하며, 타입·경계 원칙과 구체적인 코드 예제를 연결합니다.
 
-작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사하면 29개 스킬의 참조가 연결됩니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 pstack의 명시적 호출 설정을 Codex의 `allow_implicit_invocation: false`로 옮겼으며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
+작업 스킬을 설치할 때 참조하는 원칙 스킬도 같은 스킬 루트에 함께 설치하세요. 이 저장소의 `skills/` 내부 구조를 그대로 로컬 스킬 루트에 복사해 31개 스킬을 설치할 수 있습니다. `principles/`에는 상위 `SKILL.md`를 만들지 않고 17개 독립 스킬을 하위 폴더로 둡니다. 각 작업 스킬은 단독으로 호출할 수 있습니다. 원칙과 TypeScript 스킬은 `allow_implicit_invocation: false`를 사용하며, 작업 스킬이 필요한 파일을 읽거나 사용자가 이름으로 직접 호출할 수 있습니다.
 
 원칙과 TypeScript 스킬의 출처는 [pstack 원본](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack)입니다. 영문 본문을 유지하고 Codex 호출 설정과 참조 링크만 조정했습니다. 17개 원칙 스킬의 원본 커밋과 MIT 고지는 상위 [LICENSE](skills/principles/LICENSE)에서 함께 관리합니다. `reflect`의 고지는 [자체 LICENSE](skills/reflect/LICENSE)에, `explain-work`의 고지는 [자체 LICENSE](skills/explain-work/LICENSE)에 있습니다. 그 밖의 외부 원문을 사용한 스킬은 각 폴더의 `THIRD_PARTY_NOTICES.txt`를 유지합니다.
+
+`doc-coauthoring`의 출처는 [Anthropic 원본](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/doc-coauthoring)이며, 라이선스는 [LICENSE](skills/doc-coauthoring/LICENSE)에 있습니다.
 
 원칙은 `skills/principles/` 폴더를 `LICENSE`와 함께 통째로 설치하세요. 개별 설치 도구로 원칙 폴더만 스킬 루트에 복사하면 참조 경로가 달라지고 공통 고지가 빠집니다. 원칙 하나를 별도로 복사·배포할 때도 이 파일을 해당 배포본에 포함하고 참조 경로를 맞춰야 합니다.
 
