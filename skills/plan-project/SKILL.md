@@ -13,7 +13,7 @@ description: 아이디어·기존 논의·자료를 바탕으로 사용자와 �
 
 기존 프로젝트 디렉터리를 우선하고 없으면 docs/<안정적인-프로젝트명>/을 만든다. PRD.md를 진입점으로 SPEC.md·STORY.md를 연결한다. 이름·저장소가 모호할 때만 확인한다. 날짜·final·v2 사본을 늘리지 않고 기존 문서를 갱신한다. assets 폴더와 주제별 분리는 실제 필요할 때만 만든다.
 
-[문서 작성·Codex 연결](references/authoring.md)을 읽고 [doc-coauthoring](../doc-coauthoring/SKILL.md)의 맥락 수집·작성·독자 검토를 수행한다. 원본을 요약으로 대체하지 않는다. 사용자 지정 템플릿이 있으면 우선하고, 기본은 assets/templates의 PRD_TEMPLATE.md·SPEC_TEMPLATE.md·STORY_TEMPLATE.md다. [기획서 작성 원칙](assets/planning/PLANNING_GUIDE.md)을 함께 읽는다. 문서 생성 시 PRD의 기획 가이드 링크는 실제 프로젝트 가이드가 있으면 그 경로로, 없으면 https://github.com/SebellKo/skills/blob/main/planning/PLANNING_GUIDE.md 로 바꾼다. 로컬 설치 경로를 프로젝트 문서에 남기지 않는다.
+[문서 작성·Codex 연결](references/authoring.md)을 읽고 [doc-coauthoring](../doc-coauthoring/SKILL.md)의 맥락 수집·작성·독자 검토를 수행한다. 사용자 지정 템플릿이 있으면 우선하고, 기본은 저장소 최상위의 [PRD](../../templates/PRD_TEMPLATE.md)·[Spec](../../templates/SPEC_TEMPLATE.md)·[Story](../../templates/STORY_TEMPLATE.md) 템플릿이다. [기획서 작성 원칙](../../planning/PLANNING_GUIDE.md)을 함께 읽는다. 문서 생성 시 PRD의 기획 가이드 링크는 실제 프로젝트 가이드가 있으면 그 경로로, 없으면 https://github.com/SebellKo/skills/blob/main/planning/PLANNING_GUIDE.md 로 바꾼다. 로컬 설치 경로를 프로젝트 문서에 남기지 않는다.
 
 ## 2. 인터뷰로 중요한 결정을 구체화한다
 
@@ -21,15 +21,15 @@ description: 아이디어·기존 논의·자료를 바탕으로 사용자와 �
 
 사용자 경험과 범위를 정할 때 [experience-first](../principles/principle-experience-first/SKILL.md), 추가·중복 범위를 정리할 때 [subtract-before-you-add](../principles/principle-subtract-before-you-add/SKILL.md), 긴 자료를 분담할 때 [guard-the-context-window](../principles/principle-guard-the-context-window/SKILL.md)를 메인이 직접 읽는다. 조사 담당자에게도 필요한 원칙의 파일 경로와 사용자 결정·범위를 전달해 읽게 한다. 원칙을 근거로 합의한 범위를 임의 축소하지 않는다.
 
-기술 제약이 제품 동작·권한·출시·데이터·일정에 영향을 줄 가능성이 있으면 [check-feasibility](../check-feasibility/SKILL.md)로 그 부분을 조사한다. 결정 요청은 [결정 확인 템플릿](../check-feasibility/assets/templates/DECISION_TEMPLATE.md)을 사용한다. 사용자가 확인할 때까지 원래 요구사항을 유지하고 관련 확정 작업만 대기한다. 새로운 근거 없는 재승인 요청은 하지 않는다.
+기술 제약이 제품 동작·권한·출시·데이터·일정에 영향을 줄 가능성이 있으면 [check-feasibility](../check-feasibility/SKILL.md)의 조사·사용자 결정 절차를 따른다.
 
 ## 3. 합의한 내용을 문서로 만든다
 
 grilling의 공통 이해 확인 후 합의한 내용을 작성한다. 사용자가 초안 작성을 먼저 요청하면 미확정 항목을 제안·결정 대기로 표시한다. 빈 템플릿을 채우려고 기능·수요·일정·수치·담당자를 만들지 않는다. 기획 초기에는 PRD부터 시작하고, 규칙·사례가 정해지면 Spec·Story를 작성한다.
 
-PRD에는 문제의 근거, 첫 출시 범위와 제외 이유, 대표 흐름, 출시 전 확인 기준과 출시로 확인할 가설을 쓴다. Spec에는 제품의 일반 규칙을 FR로, Story에는 시작부터 완료까지의 흐름과 재현 가능한 인수 사례를 US로 쓴다. Story를 쓰다가 발견한 규칙을 Spec에 정리하며 두 문서를 오가며 구체화한다. 규칙을 복제하지 않고 링크한다. 상세 구현 계획은 design-code로 전달한다.
+템플릿과 기획서 작성 원칙에 따라 문서를 작성한다. Story를 쓰다가 발견한 규칙은 Spec에 정리하며 두 문서를 오가며 구체화한다. 상세 구현 계획은 design-code로 전달한다.
 
-관련 문서가 이미 있으면 사용자 편집을 보존하고 바뀐 부분만 수정한다. FR·US 번호와 앵커를 유지하고 기존 R 번호는 FR 대응을 남긴다. 제안·가설을 확정 사실처럼 쓰지 않는다. 문서 상태는 초안·결정 대기·사용자 확인 완료로 구분하고 기획 확인을 구현·QA 통과로 표시하지 않는다.
+관련 문서가 이미 있으면 사용자 편집을 보존하고 바뀐 부분만 수정한다. 기존 R 번호는 FR 대응을 남긴다. 문서 상태는 초안·결정 대기·사용자 확인 완료로 구분하고 기획 확인을 구현·QA 통과로 표시하지 않는다.
 
 ## 4. 일관성과 독자 이해를 확인한다
 
