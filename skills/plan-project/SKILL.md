@@ -13,7 +13,7 @@ description: 아이디어·기존 논의·자료를 바탕으로 사용자와 �
 
 기존 프로젝트 디렉터리를 우선하고 없으면 docs/<안정적인-프로젝트명>/을 만든다. PRD.md를 진입점으로 SPEC.md·STORY.md를 연결한다. 이름·저장소가 모호할 때만 확인한다. 날짜·final·v2 사본을 늘리지 않고 기존 문서를 갱신한다. assets 폴더와 주제별 분리는 실제 필요할 때만 만든다.
 
-[문서 작성·Codex 연결](references/authoring.md)을 읽고 [doc-coauthoring](../doc-coauthoring/SKILL.md)의 맥락 수집·작성·독자 검토를 수행한다. 사용자 지정 템플릿이 있으면 우선하고, 기본은 저장소 최상위의 [PRD](../../templates/PRD_TEMPLATE.md)·[Spec](../../templates/SPEC_TEMPLATE.md)·[Story](../../templates/STORY_TEMPLATE.md) 템플릿이다. [기획서 작성 원칙](../../planning/PLANNING_GUIDE.md)을 함께 읽는다. 문서 생성 시 PRD의 기획 가이드 링크는 실제 프로젝트 가이드가 있으면 그 경로로, 없으면 https://github.com/SebellKo/skills/blob/main/planning/PLANNING_GUIDE.md 로 바꾼다. 로컬 설치 경로를 프로젝트 문서에 남기지 않는다.
+[doc-coauthoring](../doc-coauthoring/SKILL.md)의 맥락 수집·작성·독자 검토를 수행한다. 사용자 지정 템플릿이 있으면 우선하고, 기본은 저장소 최상위의 [PRD](../../templates/PRD_TEMPLATE.md)·[Spec](../../templates/SPEC_TEMPLATE.md)·[Story](../../templates/STORY_TEMPLATE.md) 템플릿이다. [기획서 작성 원칙](../../templates/README.md)을 함께 읽는다. 문서 생성 시 PRD의 기획 가이드 링크는 실제 프로젝트 가이드가 있으면 그 경로로, 없으면 https://github.com/SebellKo/skills/blob/main/templates/README.md 로 바꾼다. 로컬 설치 경로를 프로젝트 문서에 남기지 않는다.
 
 ## 2. 인터뷰로 중요한 결정을 구체화한다
 
@@ -35,6 +35,6 @@ grilling의 공통 이해 확인 후 합의한 내용을 작성한다. 사용자
 
 범위와 흐름의 모순, Spec 규칙과 인수 사례의 불일치, 실패·권한·분기의 누락, 끊긴 링크·앵커를 확인한다. 모든 항목을 기계적으로 늘리지 말고 실제 기획의 중요한 동작을 검토한다.
 
-doc-coauthoring의 독자 검토는 대화 맥락이 없는 읽기 전용 서브에이전트로 수행한다. 문서 경로·독자 질문만 주고 사용자와 나눈 배경이나 예상 답을 주지 않는다. Codex 연결은 authoring.md를 따른다. 문서만으로 목표·범위·핵심 흐름·미결정을 설명할 수 있는지 확인하고 숨은 가정·모순을 반환하게 한다. 지적이 없으면 없다고 보고하게 하며, 독자 검토를 제품 승인으로 취급하지 않는다.
+doc-coauthoring의 독자 검토는 대화 맥락이 없는 읽기 전용 서브에이전트로 수행한다. 문서 경로·독자 질문만 주고 사용자와 나눈 배경이나 예상 답을 주지 않는다. 문서만으로 목표·범위·핵심 흐름·미결정을 설명할 수 있는지 확인하고 숨은 가정·모순을 반환하게 한다. 지적이 없으면 없다고 보고하게 하며, 독자 검토를 제품 승인으로 취급하지 않는다.
 
 빠진 설명은 보완하고 제품 동작을 바꿔야 하는 발견은 사용자에게 확인한다. 이미 승인한 부분을 다시 전부 인터뷰하지 않는다. 의미 있는 새 문제가 없으면 검토를 종료한다. 최종 응답에 문서 위치, 합의된 범위, 사용자 결정 대기와 미확인을 알린다. 게시가 요청됐다면 create-issue·create-pr로 연결하고 결정 코멘트와 문서가 일치하는지 확인한다.

@@ -67,6 +67,6 @@
 
 `clarify-requirements`의 요구사항 도출은 `plan-project`로, 코드·백엔드 비교는 `check-feasibility`로 옮겼습니다. 제품 결정은 사용자가 확인하며, 관련 설계·구현만 대기합니다. [결정 확인 템플릿](templates/DECISION_TEMPLATE.md)에 확인 형식과 필터 동기화 예시가 있습니다.
 
-공통 템플릿은 최상위 [templates](templates/), 기획 가이드는 [planning/PLANNING_GUIDE.md](planning/PLANNING_GUIDE.md)에서만 관리합니다. 스킬은 상대 경로로 원본을 직접 읽습니다. 로컬 설치 시 `skills/`와 같은 상위 경로에 저장소의 `templates/`·`planning/`을 심볼릭 링크로 연결합니다. 기본 설치 경로에서는 `~/.codex/templates`·`~/.codex/planning`이며, 스킬별 사본이나 동기화 스크립트는 두지 않습니다. 프로젝트 결과 문서는 docs/<프로젝트명>/에 작성하며 로컬 설치 경로를 링크하지 않습니다.
+공통 템플릿과 [기획서 작성 원칙](templates/README.md)은 최상위 [templates](templates/)에서 관리합니다. 스킬은 상대 경로로 원본을 직접 읽습니다. 로컬 설치 시 `skills/`와 같은 상위 경로에 저장소의 `templates/`를 심볼릭 링크로 연결합니다. 기본 설치 경로에서는 `~/.codex/templates`이며, 스킬별 사본이나 동기화 스크립트는 두지 않습니다. 프로젝트 결과 문서는 docs/<프로젝트명>/에 작성하며 로컬 설치 경로를 링크하지 않습니다.
 
-`grill-me`와 `grilling`은 [mattpocock/skills 고정 커밋](https://github.com/mattpocock/skills/tree/26fa27ad68141638ee4bc87a99b37dbca79a13da/skills/productivity)에서, `doc-coauthoring`은 [anthropics/skills 고정 커밋](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/doc-coauthoring)에서 원문 그대로 가져왔습니다. 각 폴더의 LICENSE를 함께 유지합니다. Codex 도구 연결은 원본을 고치지 않고 [plan-project 연결 지침](skills/plan-project/references/authoring.md)에서 설명합니다. 기존 로컬 doc-coauthoring의 Codex 편집본은 원본으로 교체합니다.
+`grill-me`와 `grilling`은 [mattpocock/skills 고정 커밋](https://github.com/mattpocock/skills/tree/26fa27ad68141638ee4bc87a99b37dbca79a13da/skills/productivity)에서, `doc-coauthoring`은 [anthropics/skills 고정 커밋](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/doc-coauthoring)에서 원문 그대로 가져왔습니다. 각 폴더의 LICENSE를 함께 유지합니다. 기존 로컬 doc-coauthoring의 Codex 편집본은 원본으로 교체합니다.
