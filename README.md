@@ -4,7 +4,7 @@
 
 | 스킬 | 역할 |
 | --- | --- |
-| [plan-project](skills/plan-project/SKILL.md) | 인터뷰와 독자 검토로 docs/<프로젝트명>/의 PRD·Spec·Story를 작성·갱신합니다. |
+| [plan-project](skills/plan-project/SKILL.md) | 대화로 첫 출시 범위와 핵심 흐름을 정한 뒤 기획 초안을 작성하고, 요청에 따라 Draft PR에서 다듬습니다. |
 | [check-feasibility](skills/check-feasibility/SKILL.md) | 기획과 현재 코드를 비교하고 제품에 영향을 주는 제약은 사용자에게 확인합니다. |
 | [doc-coauthoring](skills/doc-coauthoring/SKILL.md) | Anthropic 원본 문서 공동 작성·독자 검토 스킬입니다. |
 | [design-code](skills/design-code/SKILL.md) | 독립적인 서브에이전트 설계를 메인이 비교·통합해 하나의 코드 설계안으로 정리합니다. |
